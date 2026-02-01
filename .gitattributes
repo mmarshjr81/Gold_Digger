@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Keep batch scripts with CRLF on checkout (Windows)
+*.bat text eol=crlf
+
+# Binary files — no normalization
+*.png binary
+*.svg binary
+*.mp3 binary
+*.wav binary
